@@ -18,8 +18,10 @@ Die Technik und die Problemstellung, die sie löst, soll an einem Beispiel erlä
 [Helm]() ist the **Kubernetes** Package Manager
 
 # Kubernetes  
+* As a Metaphor is a container of Application(Docker-Continer- MyApp)
 
 
-# BROKE
+# Service Broker
+* e.g. 
 
 
