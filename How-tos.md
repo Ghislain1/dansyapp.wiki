@@ -5,6 +5,8 @@ Die Technik und die Problemstellung, die sie löst, soll an einem Beispiel erlä
 * Spring REST - Exception Handling
    * Request which not exist or error occur
    * e.g. java.lang.IndexOutOfBoundsException
+* Spring REST - Global Exception Handling 
+   * with @ControllerAdvice
 
 
 # BROKE
