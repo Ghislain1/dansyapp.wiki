@@ -21,7 +21,7 @@ Afin de ne pas recevoir n’importe quoi, un service s’appuie sur des contrats
 ![Exemple](https://blog.developpez.com/sqlpro/files/2015/10/Service-Broker-SQL-Server.jpg)
 
 
-*A quoi sert Service Broker ?
+## A quoi sert Service Broker ?
 
 
 L’objet de Service Broker, intégré à partir de SQL Server 2005, est de fournir un outil de messagerie de base de données permettant de gérer des flux de données entre serveurs SQL de manière asynchrone, sérialisé et transactionnés.
