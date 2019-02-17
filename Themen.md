@@ -15,7 +15,7 @@ Die Technik und die Problemstellung, die sie löst, soll an einem Beispiel erlä
    * Using  MySQL  Server in Docker.
 
 # Helm
-[Helm]() ist the **Kubernetes** Package Manager
+[Helm]() is the **Kubernetes** Package Manager
 
 # Kubernetes  
 * As a Metaphor is a container of Application(Docker-Continer- MyApp)
